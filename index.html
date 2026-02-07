@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Elite Restaurant | Menü</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">L'ELITE</div>
+        <p class="tagline">Lezzetin Sanatla Buluştuğu Yer</p>
+    </header>
+
+    <main class="container">
+        
+        <div id="category-section" class="grid-container">
+            <div class="card" onclick="openMenu('kahvalti')">
+                <div class="card-content">
+                    <h2>KAHVALTI</h2>
+                    <p>Serpme & Tabak Kahvaltılar</p>
+                </div>
+            </div>
+
+            <div class="card" onclick="openMenu('yemek')">
+                <div class="card-content">
+                    <h2>ANA YEMEKLER</h2>
+                    <p>Izgaralar, Makarnalar & Spesiyaller</p>
+                </div>
+            </div>
+
+            <div class="card" onclick="openMenu('tatli')">
+                <div class="card-content">
+                    <h2>TATLILAR</h2>
+                    <p>Günlük Taze Tatlılar</p>
+                </div>
+            </div>
+
+            <div class="card" onclick="openMenu('icecek')">
+                <div class="card-content">
+                    <h2>İÇECEKLER</h2>
+                    <p>Sıcak & Soğuk Lezzetler</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="menu-viewer" class="hidden">
+            <button class="back-btn" onclick="goBack()">
+                &#8592; Kategorilere Dön
+            </button>
+            
+            <div class="gallery-container">
+                <button id="prevBtn" class="nav-btn prev" onclick="changeImage(-1)">&#10094;</button>
+                
+                <img id="menu-image" src="" alt="Menü Sayfası">
+                
+                <button id="nextBtn" class="nav-btn next" onclick="changeImage(1)">&#10095;</button>
+            </div>
+
+            <div id="page-counter">Sayfa 1 / 1</div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 L'Elite Restaurant.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
